@@ -1,0 +1,24 @@
+{
+  "person": [
+    {
+      "name": "Chandra",
+      "email": "chandra@gmail.com",
+      "id": "a941"
+    },
+    {
+      "id": "707b",
+      "name": "Adit",
+      "email": "adit@gmail.com"
+    },
+    {
+      "id": "796d",
+      "name": "Andrew Sinti",
+      "email": "andrew.sinti@gmail.com"
+    },
+    {
+      "id": "b8f3",
+      "name": "Sinpanse Kalji",
+      "email": "simpanse.kalji@gmail.com"
+    }
+  ]
+}
